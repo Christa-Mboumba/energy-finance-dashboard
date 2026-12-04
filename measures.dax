@@ -1,0 +1,15 @@
+CAPEX EUR = SUM(Reporting[capex_eur])
+
+OPEX EUR = SUM(Reporting[opex_eur])
+
+Budget OPEX EUR = SUM(Reporting[budget_opex_eur])
+
+Ecart budget EUR = [OPEX EUR]-[Budget OPEX EUR]
+
+Emissions tCO2e = SUM(Reporting[co2_t])
+
+CO2e evite t = SUM(Reporting[co2_evite_t])
+
+Economies EUR = SUM(Reporting[economie_eur])
+
+Arret heures = SUM(Reporting[heures_arret])
