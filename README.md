@@ -26,3 +26,6 @@ OPEX = kWh consommés × tarif + charges hors énergie. Écart = réalisé − b
 
 ## Vérification
 Les 288 lignes CSV et l'instantané web ont été comparés : identifiants uniques, données concordantes et formules OPEX et CO2e vérifiées. Rendu navigateur, exécution locale Python et Power BI Desktop non testés ici. La collecte API facultative n'est pas testée et ne remplace jamais automatiquement les facteurs.
+
+## Performance avancée et plan d'action
+Voir [PERFORMANCE.md](PERFORMANCE.md) : intensités annuelles, DJU, complétude, objectifs et suivi des actions. Données supplémentaires fictives.

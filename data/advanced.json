@@ -1,0 +1,2780 @@
+{
+  "kind": "finance",
+  "as_of": "2026-12-04",
+  "extra": [
+    {
+      "id": 1,
+      "surface_m2": 2035,
+      "dju_ref": 420,
+      "dju_actual": 441,
+      "heating_kwh": 13421.2,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 2,
+      "surface_m2": 2035,
+      "dju_ref": 350,
+      "dju_actual": 385,
+      "heating_kwh": 5315.05,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 3,
+      "surface_m2": 2035,
+      "dju_ref": 270,
+      "dju_actual": 311,
+      "heating_kwh": 14512.55,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 4,
+      "surface_m2": 2035,
+      "dju_ref": 140,
+      "dju_actual": 119,
+      "heating_kwh": 16496.35,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 5,
+      "surface_m2": 2035,
+      "dju_ref": 60,
+      "dju_actual": 54,
+      "heating_kwh": 13239.2,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 6,
+      "surface_m2": 2035,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 10306.4,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 7,
+      "surface_m2": 2035,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 8,
+      "surface_m2": 2035,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 9,
+      "surface_m2": 2035,
+      "dju_ref": 25,
+      "dju_actual": 28,
+      "heating_kwh": 7956.65,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 10,
+      "surface_m2": 2035,
+      "dju_ref": 130,
+      "dju_actual": 150,
+      "heating_kwh": 5991.05,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 11,
+      "surface_m2": 2035,
+      "dju_ref": 260,
+      "dju_actual": 221,
+      "heating_kwh": 19460.35,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 12,
+      "surface_m2": 2035,
+      "dju_ref": 390,
+      "dju_actual": 351,
+      "heating_kwh": 12804.35,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 13,
+      "surface_m2": 2035,
+      "dju_ref": 420,
+      "dju_actual": 462,
+      "heating_kwh": 6680.05,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 14,
+      "surface_m2": 2035,
+      "dju_ref": 350,
+      "dju_actual": 402,
+      "heating_kwh": 6217.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 15,
+      "surface_m2": 2035,
+      "dju_ref": 270,
+      "dju_actual": 230,
+      "heating_kwh": 19710.6,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 16,
+      "surface_m2": 2035,
+      "dju_ref": 140,
+      "dju_actual": 126,
+      "heating_kwh": 12535.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 17,
+      "surface_m2": 2035,
+      "dju_ref": 60,
+      "dju_actual": 57,
+      "heating_kwh": 7553,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 18,
+      "surface_m2": 2035,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 3303.95,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 19,
+      "surface_m2": 2035,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 20,
+      "surface_m2": 2035,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 21,
+      "surface_m2": 2035,
+      "dju_ref": 25,
+      "dju_actual": 29,
+      "heating_kwh": 7874.1,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 22,
+      "surface_m2": 2035,
+      "dju_ref": 130,
+      "dju_actual": 111,
+      "heating_kwh": 12132.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 23,
+      "surface_m2": 2035,
+      "dju_ref": 260,
+      "dju_actual": 234,
+      "heating_kwh": 14254.5,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 24,
+      "surface_m2": 2035,
+      "dju_ref": 390,
+      "dju_actual": 371,
+      "heating_kwh": 23212.8,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 25,
+      "surface_m2": 2270,
+      "dju_ref": 420,
+      "dju_actual": 462,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 26,
+      "surface_m2": 2270,
+      "dju_ref": 350,
+      "dju_actual": 402,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 27,
+      "surface_m2": 2270,
+      "dju_ref": 270,
+      "dju_actual": 230,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 28,
+      "surface_m2": 2270,
+      "dju_ref": 140,
+      "dju_actual": 126,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 29,
+      "surface_m2": 2270,
+      "dju_ref": 60,
+      "dju_actual": 57,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 30,
+      "surface_m2": 2270,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 31,
+      "surface_m2": 2270,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 32,
+      "surface_m2": 2270,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 33,
+      "surface_m2": 2270,
+      "dju_ref": 25,
+      "dju_actual": 29,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 34,
+      "surface_m2": 2270,
+      "dju_ref": 130,
+      "dju_actual": 111,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 35,
+      "surface_m2": 2270,
+      "dju_ref": 260,
+      "dju_actual": 234,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 36,
+      "surface_m2": 2270,
+      "dju_ref": 390,
+      "dju_actual": 371,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 37,
+      "surface_m2": 2270,
+      "dju_ref": 420,
+      "dju_actual": 483,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 38,
+      "surface_m2": 2270,
+      "dju_ref": 350,
+      "dju_actual": 298,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 39,
+      "surface_m2": 2270,
+      "dju_ref": 270,
+      "dju_actual": 243,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 40,
+      "surface_m2": 2270,
+      "dju_ref": 140,
+      "dju_actual": 133,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 41,
+      "surface_m2": 2270,
+      "dju_ref": 60,
+      "dju_actual": 60,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 42,
+      "surface_m2": 2270,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 43,
+      "surface_m2": 2270,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 44,
+      "surface_m2": 2270,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 45,
+      "surface_m2": 2270,
+      "dju_ref": 25,
+      "dju_actual": 21,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 46,
+      "surface_m2": 2270,
+      "dju_ref": 130,
+      "dju_actual": 117,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 47,
+      "surface_m2": 2270,
+      "dju_ref": 260,
+      "dju_actual": 247,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 48,
+      "surface_m2": 2270,
+      "dju_ref": 390,
+      "dju_actual": 390,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 49,
+      "surface_m2": 2505,
+      "dju_ref": 420,
+      "dju_actual": 483,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 50,
+      "surface_m2": 2505,
+      "dju_ref": 350,
+      "dju_actual": 298,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 51,
+      "surface_m2": 2505,
+      "dju_ref": 270,
+      "dju_actual": 243,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 52,
+      "surface_m2": 2505,
+      "dju_ref": 140,
+      "dju_actual": 133,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 53,
+      "surface_m2": 2505,
+      "dju_ref": 60,
+      "dju_actual": 60,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 54,
+      "surface_m2": 2505,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 55,
+      "surface_m2": 2505,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 56,
+      "surface_m2": 2505,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 57,
+      "surface_m2": 2505,
+      "dju_ref": 25,
+      "dju_actual": 21,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 58,
+      "surface_m2": 2505,
+      "dju_ref": 130,
+      "dju_actual": 117,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 59,
+      "surface_m2": 2505,
+      "dju_ref": 260,
+      "dju_actual": 247,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 60,
+      "surface_m2": 2505,
+      "dju_ref": 390,
+      "dju_actual": 390,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 61,
+      "surface_m2": 2505,
+      "dju_ref": 420,
+      "dju_actual": 357,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 62,
+      "surface_m2": 2505,
+      "dju_ref": 350,
+      "dju_actual": 315,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 63,
+      "surface_m2": 2505,
+      "dju_ref": 270,
+      "dju_actual": 257,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 64,
+      "surface_m2": 2505,
+      "dju_ref": 140,
+      "dju_actual": 140,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 65,
+      "surface_m2": 2505,
+      "dju_ref": 60,
+      "dju_actual": 63,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 66,
+      "surface_m2": 2505,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 67,
+      "surface_m2": 2505,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 68,
+      "surface_m2": 2505,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 69,
+      "surface_m2": 2505,
+      "dju_ref": 25,
+      "dju_actual": 23,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 70,
+      "surface_m2": 2505,
+      "dju_ref": 130,
+      "dju_actual": 124,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 71,
+      "surface_m2": 2505,
+      "dju_ref": 260,
+      "dju_actual": 260,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 72,
+      "surface_m2": 2505,
+      "dju_ref": 390,
+      "dju_actual": 410,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 73,
+      "surface_m2": 2740,
+      "dju_ref": 420,
+      "dju_actual": 357,
+      "heating_kwh": 17499.3,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 74,
+      "surface_m2": 2740,
+      "dju_ref": 350,
+      "dju_actual": 315,
+      "heating_kwh": 8917.35,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 75,
+      "surface_m2": 2740,
+      "dju_ref": 270,
+      "dju_actual": 257,
+      "heating_kwh": 8126.95,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 76,
+      "surface_m2": 2740,
+      "dju_ref": 140,
+      "dju_actual": 140,
+      "heating_kwh": 4425.85,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 77,
+      "surface_m2": 2740,
+      "dju_ref": 60,
+      "dju_actual": 63,
+      "heating_kwh": 5099.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 78,
+      "surface_m2": 2740,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 5654.35,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 79,
+      "surface_m2": 2740,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 80,
+      "surface_m2": 2740,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 81,
+      "surface_m2": 2740,
+      "dju_ref": 25,
+      "dju_actual": 23,
+      "heating_kwh": 5117.45,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 82,
+      "surface_m2": 2740,
+      "dju_ref": 130,
+      "dju_actual": 124,
+      "heating_kwh": 9789.65,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 83,
+      "surface_m2": 2740,
+      "dju_ref": 260,
+      "dju_actual": 260,
+      "heating_kwh": 19428.5,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 84,
+      "surface_m2": 2740,
+      "dju_ref": 390,
+      "dju_actual": 410,
+      "heating_kwh": 15561,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 85,
+      "surface_m2": 2740,
+      "dju_ref": 420,
+      "dju_actual": 378,
+      "heating_kwh": 24148.15,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 86,
+      "surface_m2": 2740,
+      "dju_ref": 350,
+      "dju_actual": 333,
+      "heating_kwh": 12390.95,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 87,
+      "surface_m2": 2740,
+      "dju_ref": 270,
+      "dju_actual": 270,
+      "heating_kwh": 6779.5,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 88,
+      "surface_m2": 2740,
+      "dju_ref": 140,
+      "dju_actual": 147,
+      "heating_kwh": 18455.45,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 89,
+      "surface_m2": 2740,
+      "dju_ref": 60,
+      "dju_actual": 66,
+      "heating_kwh": 5159.7,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 90,
+      "surface_m2": 2740,
+      "dju_ref": 10,
+      "dju_actual": 12,
+      "heating_kwh": 3657.55,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 91,
+      "surface_m2": 2740,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 92,
+      "surface_m2": 2740,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 93,
+      "surface_m2": 2740,
+      "dju_ref": 25,
+      "dju_actual": 24,
+      "heating_kwh": 13725.4,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 94,
+      "surface_m2": 2740,
+      "dju_ref": 130,
+      "dju_actual": 130,
+      "heating_kwh": 5840.25,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 95,
+      "surface_m2": 2740,
+      "dju_ref": 260,
+      "dju_actual": 273,
+      "heating_kwh": 19134.05,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 96,
+      "surface_m2": 2740,
+      "dju_ref": 390,
+      "dju_actual": 429,
+      "heating_kwh": 20062.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 97,
+      "surface_m2": 2975,
+      "dju_ref": 420,
+      "dju_actual": 378,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 98,
+      "surface_m2": 2975,
+      "dju_ref": 350,
+      "dju_actual": 333,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 99,
+      "surface_m2": 2975,
+      "dju_ref": 270,
+      "dju_actual": 270,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 100,
+      "surface_m2": 2975,
+      "dju_ref": 140,
+      "dju_actual": 147,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 101,
+      "surface_m2": 2975,
+      "dju_ref": 60,
+      "dju_actual": 66,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 102,
+      "surface_m2": 2975,
+      "dju_ref": 10,
+      "dju_actual": 12,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 103,
+      "surface_m2": 2975,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 104,
+      "surface_m2": 2975,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 105,
+      "surface_m2": 2975,
+      "dju_ref": 25,
+      "dju_actual": 24,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 106,
+      "surface_m2": 2975,
+      "dju_ref": 130,
+      "dju_actual": 130,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 107,
+      "surface_m2": 2975,
+      "dju_ref": 260,
+      "dju_actual": 273,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 108,
+      "surface_m2": 2975,
+      "dju_ref": 390,
+      "dju_actual": 429,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 109,
+      "surface_m2": 2975,
+      "dju_ref": 420,
+      "dju_actual": 399,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 110,
+      "surface_m2": 2975,
+      "dju_ref": 350,
+      "dju_actual": 350,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 111,
+      "surface_m2": 2975,
+      "dju_ref": 270,
+      "dju_actual": 284,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 112,
+      "surface_m2": 2975,
+      "dju_ref": 140,
+      "dju_actual": 154,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 113,
+      "surface_m2": 2975,
+      "dju_ref": 60,
+      "dju_actual": 69,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 114,
+      "surface_m2": 2975,
+      "dju_ref": 10,
+      "dju_actual": 9,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 115,
+      "surface_m2": 2975,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 116,
+      "surface_m2": 2975,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 117,
+      "surface_m2": 2975,
+      "dju_ref": 25,
+      "dju_actual": 25,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 118,
+      "surface_m2": 2975,
+      "dju_ref": 130,
+      "dju_actual": 137,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 119,
+      "surface_m2": 2975,
+      "dju_ref": 260,
+      "dju_actual": 286,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 120,
+      "surface_m2": 2975,
+      "dju_ref": 390,
+      "dju_actual": 448,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 121,
+      "surface_m2": 3210,
+      "dju_ref": 420,
+      "dju_actual": 399,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 122,
+      "surface_m2": 3210,
+      "dju_ref": 350,
+      "dju_actual": 350,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 123,
+      "surface_m2": 3210,
+      "dju_ref": 270,
+      "dju_actual": 284,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 124,
+      "surface_m2": 3210,
+      "dju_ref": 140,
+      "dju_actual": 154,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 125,
+      "surface_m2": 3210,
+      "dju_ref": 60,
+      "dju_actual": 69,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 126,
+      "surface_m2": 3210,
+      "dju_ref": 10,
+      "dju_actual": 9,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 127,
+      "surface_m2": 3210,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 128,
+      "surface_m2": 3210,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 129,
+      "surface_m2": 3210,
+      "dju_ref": 25,
+      "dju_actual": 25,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 130,
+      "surface_m2": 3210,
+      "dju_ref": 130,
+      "dju_actual": 137,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 131,
+      "surface_m2": 3210,
+      "dju_ref": 260,
+      "dju_actual": 286,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 132,
+      "surface_m2": 3210,
+      "dju_ref": 390,
+      "dju_actual": 448,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 133,
+      "surface_m2": 3210,
+      "dju_ref": 420,
+      "dju_actual": 420,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 134,
+      "surface_m2": 3210,
+      "dju_ref": 350,
+      "dju_actual": 368,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 135,
+      "surface_m2": 3210,
+      "dju_ref": 270,
+      "dju_actual": 297,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 136,
+      "surface_m2": 3210,
+      "dju_ref": 140,
+      "dju_actual": 161,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 137,
+      "surface_m2": 3210,
+      "dju_ref": 60,
+      "dju_actual": 51,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 138,
+      "surface_m2": 3210,
+      "dju_ref": 10,
+      "dju_actual": 9,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 139,
+      "surface_m2": 3210,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 140,
+      "surface_m2": 3210,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 141,
+      "surface_m2": 3210,
+      "dju_ref": 25,
+      "dju_actual": 26,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 142,
+      "surface_m2": 3210,
+      "dju_ref": 130,
+      "dju_actual": 143,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 143,
+      "surface_m2": 3210,
+      "dju_ref": 260,
+      "dju_actual": 299,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 144,
+      "surface_m2": 3210,
+      "dju_ref": 390,
+      "dju_actual": 332,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 145,
+      "surface_m2": 3445,
+      "dju_ref": 420,
+      "dju_actual": 420,
+      "heating_kwh": 12563.85,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 146,
+      "surface_m2": 3445,
+      "dju_ref": 350,
+      "dju_actual": 368,
+      "heating_kwh": 24072.1,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 147,
+      "surface_m2": 3445,
+      "dju_ref": 270,
+      "dju_actual": 297,
+      "heating_kwh": 4865.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 148,
+      "surface_m2": 3445,
+      "dju_ref": 140,
+      "dju_actual": 161,
+      "heating_kwh": 11149.45,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 149,
+      "surface_m2": 3445,
+      "dju_ref": 60,
+      "dju_actual": 51,
+      "heating_kwh": 9601.8,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 150,
+      "surface_m2": 3445,
+      "dju_ref": 10,
+      "dju_actual": 9,
+      "heating_kwh": 8984.3,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 151,
+      "surface_m2": 3445,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 152,
+      "surface_m2": 3445,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 153,
+      "surface_m2": 3445,
+      "dju_ref": 25,
+      "dju_actual": 26,
+      "heating_kwh": 13774.8,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 154,
+      "surface_m2": 3445,
+      "dju_ref": 130,
+      "dju_actual": 143,
+      "heating_kwh": 3454.1,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 155,
+      "surface_m2": 3445,
+      "dju_ref": 260,
+      "dju_actual": 299,
+      "heating_kwh": 9453.6,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 156,
+      "surface_m2": 3445,
+      "dju_ref": 390,
+      "dju_actual": 332,
+      "heating_kwh": 9282.65,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 157,
+      "surface_m2": 3445,
+      "dju_ref": 420,
+      "dju_actual": 441,
+      "heating_kwh": 13978.25,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 158,
+      "surface_m2": 3445,
+      "dju_ref": 350,
+      "dju_actual": 385,
+      "heating_kwh": 16758.3,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 159,
+      "surface_m2": 3445,
+      "dju_ref": 270,
+      "dju_actual": 311,
+      "heating_kwh": 9872.85,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 160,
+      "surface_m2": 3445,
+      "dju_ref": 140,
+      "dju_actual": 119,
+      "heating_kwh": 11371.1,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 161,
+      "surface_m2": 3445,
+      "dju_ref": 60,
+      "dju_actual": 54,
+      "heating_kwh": 7443.15,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 162,
+      "surface_m2": 3445,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 7519.85,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 163,
+      "surface_m2": 3445,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 164,
+      "surface_m2": 3445,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 165,
+      "surface_m2": 3445,
+      "dju_ref": 25,
+      "dju_actual": 28,
+      "heating_kwh": 8588.45,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 166,
+      "surface_m2": 3445,
+      "dju_ref": 130,
+      "dju_actual": 150,
+      "heating_kwh": 10151.7,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 167,
+      "surface_m2": 3445,
+      "dju_ref": 260,
+      "dju_actual": 221,
+      "heating_kwh": 12773.15,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 168,
+      "surface_m2": 3445,
+      "dju_ref": 390,
+      "dju_actual": 351,
+      "heating_kwh": 14474.85,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 169,
+      "surface_m2": 3680,
+      "dju_ref": 420,
+      "dju_actual": 441,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 170,
+      "surface_m2": 3680,
+      "dju_ref": 350,
+      "dju_actual": 385,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 171,
+      "surface_m2": 3680,
+      "dju_ref": 270,
+      "dju_actual": 311,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 172,
+      "surface_m2": 3680,
+      "dju_ref": 140,
+      "dju_actual": 119,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 173,
+      "surface_m2": 3680,
+      "dju_ref": 60,
+      "dju_actual": 54,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 174,
+      "surface_m2": 3680,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 175,
+      "surface_m2": 3680,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 176,
+      "surface_m2": 3680,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 177,
+      "surface_m2": 3680,
+      "dju_ref": 25,
+      "dju_actual": 28,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 178,
+      "surface_m2": 3680,
+      "dju_ref": 130,
+      "dju_actual": 150,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 179,
+      "surface_m2": 3680,
+      "dju_ref": 260,
+      "dju_actual": 221,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 180,
+      "surface_m2": 3680,
+      "dju_ref": 390,
+      "dju_actual": 351,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 181,
+      "surface_m2": 3680,
+      "dju_ref": 420,
+      "dju_actual": 462,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 182,
+      "surface_m2": 3680,
+      "dju_ref": 350,
+      "dju_actual": 402,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 183,
+      "surface_m2": 3680,
+      "dju_ref": 270,
+      "dju_actual": 230,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 184,
+      "surface_m2": 3680,
+      "dju_ref": 140,
+      "dju_actual": 126,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 185,
+      "surface_m2": 3680,
+      "dju_ref": 60,
+      "dju_actual": 57,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 186,
+      "surface_m2": 3680,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 187,
+      "surface_m2": 3680,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 188,
+      "surface_m2": 3680,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 189,
+      "surface_m2": 3680,
+      "dju_ref": 25,
+      "dju_actual": 29,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 190,
+      "surface_m2": 3680,
+      "dju_ref": 130,
+      "dju_actual": 111,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 191,
+      "surface_m2": 3680,
+      "dju_ref": 260,
+      "dju_actual": 234,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 192,
+      "surface_m2": 3680,
+      "dju_ref": 390,
+      "dju_actual": 371,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 193,
+      "surface_m2": 3915,
+      "dju_ref": 420,
+      "dju_actual": 462,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 194,
+      "surface_m2": 3915,
+      "dju_ref": 350,
+      "dju_actual": 402,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 195,
+      "surface_m2": 3915,
+      "dju_ref": 270,
+      "dju_actual": 230,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 196,
+      "surface_m2": 3915,
+      "dju_ref": 140,
+      "dju_actual": 126,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 197,
+      "surface_m2": 3915,
+      "dju_ref": 60,
+      "dju_actual": 57,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 198,
+      "surface_m2": 3915,
+      "dju_ref": 10,
+      "dju_actual": 10,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 199,
+      "surface_m2": 3915,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 200,
+      "surface_m2": 3915,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 201,
+      "surface_m2": 3915,
+      "dju_ref": 25,
+      "dju_actual": 29,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 202,
+      "surface_m2": 3915,
+      "dju_ref": 130,
+      "dju_actual": 111,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 203,
+      "surface_m2": 3915,
+      "dju_ref": 260,
+      "dju_actual": 234,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 204,
+      "surface_m2": 3915,
+      "dju_ref": 390,
+      "dju_actual": 371,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 205,
+      "surface_m2": 3915,
+      "dju_ref": 420,
+      "dju_actual": 483,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 206,
+      "surface_m2": 3915,
+      "dju_ref": 350,
+      "dju_actual": 298,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 207,
+      "surface_m2": 3915,
+      "dju_ref": 270,
+      "dju_actual": 243,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 208,
+      "surface_m2": 3915,
+      "dju_ref": 140,
+      "dju_actual": 133,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 209,
+      "surface_m2": 3915,
+      "dju_ref": 60,
+      "dju_actual": 60,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 210,
+      "surface_m2": 3915,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 211,
+      "surface_m2": 3915,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 212,
+      "surface_m2": 3915,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 213,
+      "surface_m2": 3915,
+      "dju_ref": 25,
+      "dju_actual": 21,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 214,
+      "surface_m2": 3915,
+      "dju_ref": 130,
+      "dju_actual": 117,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 215,
+      "surface_m2": 3915,
+      "dju_ref": 260,
+      "dju_actual": 247,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 216,
+      "surface_m2": 3915,
+      "dju_ref": 390,
+      "dju_actual": 390,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 217,
+      "surface_m2": 4150,
+      "dju_ref": 420,
+      "dju_actual": 483,
+      "heating_kwh": 18299.45,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 218,
+      "surface_m2": 4150,
+      "dju_ref": 350,
+      "dju_actual": 298,
+      "heating_kwh": 17938.05,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 219,
+      "surface_m2": 4150,
+      "dju_ref": 270,
+      "dju_actual": 243,
+      "heating_kwh": 18415.15,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 220,
+      "surface_m2": 4150,
+      "dju_ref": 140,
+      "dju_actual": 133,
+      "heating_kwh": 10000.9,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 221,
+      "surface_m2": 4150,
+      "dju_ref": 60,
+      "dju_actual": 60,
+      "heating_kwh": 9744.8,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 222,
+      "surface_m2": 4150,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 7351.5,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 223,
+      "surface_m2": 4150,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 224,
+      "surface_m2": 4150,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 225,
+      "surface_m2": 4150,
+      "dju_ref": 25,
+      "dju_actual": 21,
+      "heating_kwh": 10254.4,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 226,
+      "surface_m2": 4150,
+      "dju_ref": 130,
+      "dju_actual": 117,
+      "heating_kwh": 5110.3,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 227,
+      "surface_m2": 4150,
+      "dju_ref": 260,
+      "dju_actual": 247,
+      "heating_kwh": 5962.45,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 228,
+      "surface_m2": 4150,
+      "dju_ref": 390,
+      "dju_actual": 390,
+      "heating_kwh": 23223.85,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 229,
+      "surface_m2": 4150,
+      "dju_ref": 420,
+      "dju_actual": 357,
+      "heating_kwh": 6360.9,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 230,
+      "surface_m2": 4150,
+      "dju_ref": 350,
+      "dju_actual": 315,
+      "heating_kwh": 8957,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 231,
+      "surface_m2": 4150,
+      "dju_ref": 270,
+      "dju_actual": 257,
+      "heating_kwh": 10350.6,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 232,
+      "surface_m2": 4150,
+      "dju_ref": 140,
+      "dju_actual": 140,
+      "heating_kwh": 10667.15,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 233,
+      "surface_m2": 4150,
+      "dju_ref": 60,
+      "dju_actual": 63,
+      "heating_kwh": 11533.6,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 234,
+      "surface_m2": 4150,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 6095.05,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 235,
+      "surface_m2": 4150,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 236,
+      "surface_m2": 4150,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 237,
+      "surface_m2": 4150,
+      "dju_ref": 25,
+      "dju_actual": 23,
+      "heating_kwh": 10212.15,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 238,
+      "surface_m2": 4150,
+      "dju_ref": 130,
+      "dju_actual": 124,
+      "heating_kwh": 14116.05,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 239,
+      "surface_m2": 4150,
+      "dju_ref": 260,
+      "dju_actual": 260,
+      "heating_kwh": 11581.7,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 240,
+      "surface_m2": 4150,
+      "dju_ref": 390,
+      "dju_actual": 410,
+      "heating_kwh": 8531.9,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 241,
+      "surface_m2": 4385,
+      "dju_ref": 420,
+      "dju_actual": 357,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 242,
+      "surface_m2": 4385,
+      "dju_ref": 350,
+      "dju_actual": 315,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 243,
+      "surface_m2": 4385,
+      "dju_ref": 270,
+      "dju_actual": 257,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 244,
+      "surface_m2": 4385,
+      "dju_ref": 140,
+      "dju_actual": 140,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 245,
+      "surface_m2": 4385,
+      "dju_ref": 60,
+      "dju_actual": 63,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 246,
+      "surface_m2": 4385,
+      "dju_ref": 10,
+      "dju_actual": 11,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 247,
+      "surface_m2": 4385,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 248,
+      "surface_m2": 4385,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 249,
+      "surface_m2": 4385,
+      "dju_ref": 25,
+      "dju_actual": 23,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 250,
+      "surface_m2": 4385,
+      "dju_ref": 130,
+      "dju_actual": 124,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 251,
+      "surface_m2": 4385,
+      "dju_ref": 260,
+      "dju_actual": 260,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 252,
+      "surface_m2": 4385,
+      "dju_ref": 390,
+      "dju_actual": 410,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 253,
+      "surface_m2": 4385,
+      "dju_ref": 420,
+      "dju_actual": 378,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 254,
+      "surface_m2": 4385,
+      "dju_ref": 350,
+      "dju_actual": 333,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 255,
+      "surface_m2": 4385,
+      "dju_ref": 270,
+      "dju_actual": 270,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 256,
+      "surface_m2": 4385,
+      "dju_ref": 140,
+      "dju_actual": 147,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 257,
+      "surface_m2": 4385,
+      "dju_ref": 60,
+      "dju_actual": 66,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 258,
+      "surface_m2": 4385,
+      "dju_ref": 10,
+      "dju_actual": 12,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 259,
+      "surface_m2": 4385,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 260,
+      "surface_m2": 4385,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 261,
+      "surface_m2": 4385,
+      "dju_ref": 25,
+      "dju_actual": 24,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 262,
+      "surface_m2": 4385,
+      "dju_ref": 130,
+      "dju_actual": 130,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 263,
+      "surface_m2": 4385,
+      "dju_ref": 260,
+      "dju_actual": 273,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 264,
+      "surface_m2": 4385,
+      "dju_ref": 390,
+      "dju_actual": 429,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 265,
+      "surface_m2": 4620,
+      "dju_ref": 420,
+      "dju_actual": 378,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 266,
+      "surface_m2": 4620,
+      "dju_ref": 350,
+      "dju_actual": 333,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 267,
+      "surface_m2": 4620,
+      "dju_ref": 270,
+      "dju_actual": 270,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 268,
+      "surface_m2": 4620,
+      "dju_ref": 140,
+      "dju_actual": 147,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 269,
+      "surface_m2": 4620,
+      "dju_ref": 60,
+      "dju_actual": 66,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 270,
+      "surface_m2": 4620,
+      "dju_ref": 10,
+      "dju_actual": 12,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 271,
+      "surface_m2": 4620,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 272,
+      "surface_m2": 4620,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 273,
+      "surface_m2": 4620,
+      "dju_ref": 25,
+      "dju_actual": 24,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 274,
+      "surface_m2": 4620,
+      "dju_ref": 130,
+      "dju_actual": 130,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 275,
+      "surface_m2": 4620,
+      "dju_ref": 260,
+      "dju_actual": 273,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 276,
+      "surface_m2": 4620,
+      "dju_ref": 390,
+      "dju_actual": 429,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 277,
+      "surface_m2": 4620,
+      "dju_ref": 420,
+      "dju_actual": 399,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 278,
+      "surface_m2": 4620,
+      "dju_ref": 350,
+      "dju_actual": 350,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 279,
+      "surface_m2": 4620,
+      "dju_ref": 270,
+      "dju_actual": 284,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    },
+    {
+      "id": 280,
+      "surface_m2": 4620,
+      "dju_ref": 140,
+      "dju_actual": 154,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 281,
+      "surface_m2": 4620,
+      "dju_ref": 60,
+      "dju_actual": 69,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 282,
+      "surface_m2": 4620,
+      "dju_ref": 10,
+      "dju_actual": 9,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 283,
+      "surface_m2": 4620,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 284,
+      "surface_m2": 4620,
+      "dju_ref": 0,
+      "dju_actual": 0,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 285,
+      "surface_m2": 4620,
+      "dju_ref": 25,
+      "dju_actual": 25,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 29
+    },
+    {
+      "id": 286,
+      "surface_m2": 4620,
+      "dju_ref": 130,
+      "dju_actual": 137,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 287,
+      "surface_m2": 4620,
+      "dju_ref": 260,
+      "dju_actual": 286,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 30
+    },
+    {
+      "id": 288,
+      "surface_m2": 4620,
+      "dju_ref": 390,
+      "dju_actual": 448,
+      "heating_kwh": 0,
+      "expected_records": 30,
+      "received_records": 28
+    }
+  ],
+  "plan": [
+    {
+      "id": 1,
+      "site": "Site 01",
+      "action": "Optimisation des consignes",
+      "owner": "Energy Manager",
+      "due": "2026-07-20",
+      "progress": 100,
+      "budget_eur": 10000,
+      "spent_eur": 9400,
+      "expected_saving_eur": 2500,
+      "measured_saving_eur": 2300,
+      "expected_co2_t": 1.5,
+      "measured_co2_t": 1.2,
+      "completed_on": "2026-07-10"
+    },
+    {
+      "id": 2,
+      "site": "Site 02",
+      "action": "Contrôle des talons",
+      "owner": "Responsable technique",
+      "due": "2026-08-20",
+      "progress": 75,
+      "budget_eur": 13500,
+      "spent_eur": 9517.5,
+      "expected_saving_eur": 2900,
+      "measured_saving_eur": null,
+      "expected_co2_t": 1.9,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 3,
+      "site": "Site 03",
+      "action": "Fiabilisation des compteurs",
+      "owner": "Référent données",
+      "due": "2026-09-20",
+      "progress": 40,
+      "budget_eur": 17000,
+      "spent_eur": 6392,
+      "expected_saving_eur": 3300,
+      "measured_saving_eur": null,
+      "expected_co2_t": 2.3,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 4,
+      "site": "Site 04",
+      "action": "Révision puissance souscrite",
+      "owner": "Energy Manager",
+      "due": "2026-10-20",
+      "progress": 0,
+      "budget_eur": 20500,
+      "spent_eur": 0,
+      "expected_saving_eur": 3700,
+      "measured_saving_eur": null,
+      "expected_co2_t": 2.7,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 5,
+      "site": "Site 05",
+      "action": "Déploiement LED",
+      "owner": "Responsable technique",
+      "due": "2026-11-20",
+      "progress": 90,
+      "budget_eur": 24000,
+      "spent_eur": 20304,
+      "expected_saving_eur": 4100,
+      "measured_saving_eur": null,
+      "expected_co2_t": 3.1,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 6,
+      "site": "Site 06",
+      "action": "Réglage horaires CVC",
+      "owner": "Référent données",
+      "due": "2026-12-20",
+      "progress": 100,
+      "budget_eur": 27500,
+      "spent_eur": 25850,
+      "expected_saving_eur": 4500,
+      "measured_saving_eur": 4300,
+      "expected_co2_t": 3.5,
+      "measured_co2_t": 3.2,
+      "completed_on": "2026-07-10"
+    },
+    {
+      "id": 7,
+      "site": "Site 07",
+      "action": "Optimisation des consignes",
+      "owner": "Energy Manager",
+      "due": "2026-07-20",
+      "progress": 100,
+      "budget_eur": 31000,
+      "spent_eur": 29140,
+      "expected_saving_eur": 4900,
+      "measured_saving_eur": 4700,
+      "expected_co2_t": 3.9,
+      "measured_co2_t": 3.6,
+      "completed_on": "2026-07-10"
+    },
+    {
+      "id": 8,
+      "site": "Site 08",
+      "action": "Contrôle des talons",
+      "owner": "Responsable technique",
+      "due": "2026-08-20",
+      "progress": 75,
+      "budget_eur": 34500,
+      "spent_eur": 24322.5,
+      "expected_saving_eur": 5300,
+      "measured_saving_eur": null,
+      "expected_co2_t": 4.3,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 9,
+      "site": "Site 09",
+      "action": "Fiabilisation des compteurs",
+      "owner": "Référent données",
+      "due": "2026-09-20",
+      "progress": 40,
+      "budget_eur": 38000,
+      "spent_eur": 14288,
+      "expected_saving_eur": 5700,
+      "measured_saving_eur": null,
+      "expected_co2_t": 4.7,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 10,
+      "site": "Site 10",
+      "action": "Révision puissance souscrite",
+      "owner": "Energy Manager",
+      "due": "2026-10-20",
+      "progress": 0,
+      "budget_eur": 41500,
+      "spent_eur": 0,
+      "expected_saving_eur": 6100,
+      "measured_saving_eur": null,
+      "expected_co2_t": 5.1,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 11,
+      "site": "Site 11",
+      "action": "Déploiement LED",
+      "owner": "Responsable technique",
+      "due": "2026-11-20",
+      "progress": 90,
+      "budget_eur": 45000,
+      "spent_eur": 38070,
+      "expected_saving_eur": 6500,
+      "measured_saving_eur": null,
+      "expected_co2_t": 5.5,
+      "measured_co2_t": null,
+      "completed_on": ""
+    },
+    {
+      "id": 12,
+      "site": "Site 12",
+      "action": "Réglage horaires CVC",
+      "owner": "Référent données",
+      "due": "2026-12-20",
+      "progress": 100,
+      "budget_eur": 48500,
+      "spent_eur": 45590,
+      "expected_saving_eur": 6900,
+      "measured_saving_eur": 6700,
+      "expected_co2_t": 5.9,
+      "measured_co2_t": 5.6,
+      "completed_on": "2026-07-10"
+    }
+  ]
+}

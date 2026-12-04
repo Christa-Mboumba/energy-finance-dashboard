@@ -72,3 +72,7 @@ def build(folder,number):
         print(folder.name,len(result),"lignes ; contrôles OK ; CAPEX",round(sum(r["capex_eur"] for r in result),2),"EUR")
 if __name__=="__main__":
     build(ROOT,1)
+
+if __name__ == '__main__':
+    from advanced_build import build_advanced
+    build_advanced(ROOT/'energy.sqlite')
