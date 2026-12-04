@@ -1,5 +1,3 @@
-# Energy Finance — Budget énergétique multisite
+# Energy Finance Dashboard
 
-Suivi CAPEX, OPEX, écarts budgétaires et émissions de GES sur 12 bâtiments et 24 mois.
-
-Projet de portfolio assisté par IA. Données fictives, aucune donnée employeur. Facteurs d’émission illustratifs à remplacer par des facteurs documentés avant usage réel.
+Pilotage énergétique, financier et carbone de 12 bâtiments sur 24 mois. Données fictives. Ouvrir index.html dans un navigateur. Projet personnel assisté par IA.
