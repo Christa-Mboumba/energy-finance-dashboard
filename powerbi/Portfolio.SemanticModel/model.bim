@@ -1,0 +1,180 @@
+{
+  "name": "Portfolio",
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Reporting",
+        "columns": [
+          {
+            "name": "id",
+            "sourceColumn": "id",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periode",
+            "sourceColumn": "periode",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "site",
+            "sourceColumn": "site",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "action",
+            "sourceColumn": "action",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "energie",
+            "sourceColumn": "energie",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "kwh_reference",
+            "sourceColumn": "kwh_reference",
+            "dataType": "int64",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "kwh_reel",
+            "sourceColumn": "kwh_reel",
+            "dataType": "int64",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "prix_eur_kwh",
+            "sourceColumn": "prix_eur_kwh",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "facteur_kg_kwh",
+            "sourceColumn": "facteur_kg_kwh",
+            "dataType": "double",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "capex_eur",
+            "sourceColumn": "capex_eur",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "opex_hors_energie_eur",
+            "sourceColumn": "opex_hors_energie_eur",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "budget_opex_eur",
+            "sourceColumn": "budget_opex_eur",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "heures_arret",
+            "sourceColumn": "heures_arret",
+            "dataType": "int64",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "interventions",
+            "sourceColumn": "interventions",
+            "dataType": "int64",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "opex_eur",
+            "sourceColumn": "opex_eur",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "co2_t",
+            "sourceColumn": "co2_t",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "co2_evite_t",
+            "sourceColumn": "co2_evite_t",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "economie_eur",
+            "sourceColumn": "economie_eur",
+            "dataType": "double",
+            "summarizeBy": "sum"
+          }
+        ],
+        "measures": [
+          {
+            "name": "CAPEX EUR",
+            "expression": "SUM(Reporting[capex_eur])",
+            "formatString": "#,0 €"
+          },
+          {
+            "name": "OPEX EUR",
+            "expression": "SUM(Reporting[opex_eur])",
+            "formatString": "#,0 €"
+          },
+          {
+            "name": "Budget OPEX EUR",
+            "expression": "SUM(Reporting[budget_opex_eur])",
+            "formatString": "#,0 €"
+          },
+          {
+            "name": "Ecart budget EUR",
+            "expression": "[OPEX EUR]-[Budget OPEX EUR]",
+            "formatString": "#,0 €"
+          },
+          {
+            "name": "Emissions tCO2e",
+            "expression": "SUM(Reporting[co2_t])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "CO2e evite t",
+            "expression": "SUM(Reporting[co2_evite_t])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Economies EUR",
+            "expression": "SUM(Reporting[economie_eur])",
+            "formatString": "#,0 €"
+          },
+          {
+            "name": "Arret heures",
+            "expression": "SUM(Reporting[heures_arret])",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Reporting",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Odbc.Query(\"dsn=EnergyPortfolio01\", \"SELECT * FROM reporting\")",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
