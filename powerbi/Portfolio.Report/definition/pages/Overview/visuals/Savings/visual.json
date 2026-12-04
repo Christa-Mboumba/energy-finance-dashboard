@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Savings",
+  "position": {
+    "x": 650,
+    "y": 370,
+    "z": 3000,
+    "width": 610,
+    "height": 330,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reporting"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "Reporting.action",
+              "nativeQueryRef": "action"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reporting"
+                    }
+                  },
+                  "Property": "Economies EUR"
+                }
+              },
+              "queryRef": "Reporting.Economies EUR",
+              "nativeQueryRef": "Economies EUR"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

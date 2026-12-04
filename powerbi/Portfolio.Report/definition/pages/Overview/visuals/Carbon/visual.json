@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "Carbon",
+  "position": {
+    "x": 20,
+    "y": 370,
+    "z": 2000,
+    "width": 610,
+    "height": 330,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reporting"
+                    }
+                  },
+                  "Property": "energie"
+                }
+              },
+              "queryRef": "Reporting.energie",
+              "nativeQueryRef": "energie"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reporting"
+                    }
+                  },
+                  "Property": "Emissions tCO2e"
+                }
+              },
+              "queryRef": "Reporting.Emissions tCO2e",
+              "nativeQueryRef": "Emissions tCO2e"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
