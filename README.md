@@ -1,11 +1,13 @@
 # Energy Finance Dashboard | Christa
 
+**[▶ Ouvrir l’application interactive en ligne](https://christa-mboumba.github.io/energy-finance-dashboard/)**
+
 **Pilotage des dépenses, des consommations et des émissions de GES d'un portefeuille immobilier.**
 
 Projet de portfolio assisté par IA, données synthétiques : 12 bâtiments, 24 mois (2025–2026), 288 lignes au grain site/mois. Aucun fichier employeur.
 
 ## Application
-Ouvrir index.html dans un navigateur (aucune dépendance). Déploiement GitHub Pages : Settings → Pages → main / root, à activer. Filtres site, mois, énergie, action ; CAPEX, OPEX, écart budgétaire, émissions, économies, comparaison mensuelle et export CSV.
+Ouvrir index.html dans un navigateur (aucune dépendance). Application publiée sur GitHub Pages. Filtres site, mois, énergie, action ; CAPEX, OPEX, écart budgétaire, émissions, économies, comparaison mensuelle et export CSV.
 
 ## Pipeline
 `python build.py` (Python 3.10+, bibliothèque standard) : data.csv → SQLite, contrôles et vue reporting → reporting.csv, data.js et sources Power BI. Un instantané reporting.csv issu des données vérifiées est fourni sous data/ pour faciliter l'import initial.
